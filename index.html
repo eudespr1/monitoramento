@@ -862,10 +862,10 @@ const INIT={
  mapa:()=>geoShow()
 };
 const SCR={home:['AÇÕES GOVERNAMENTAIS<br>Painel de acompanhamento','Escolha o visual que deseja consultar.','v-home'],
- plano:['AÇÕES GOVERNAMENTAIS<br>Ações não orçamentárias e Indicadores','Compromissos sem MAPP, com situação “Em andamento” ou “Finalizada”, e acompanhamento das metas e medições anuais de 2026 a 2028.','v-plano'],
- acoes:['AÇÕES GOVERNAMENTAIS<br>Ações orçamentárias','Subprodutos das ações orçamentárias por programa e órgão executor, com metas e medições anuais de 2026 a 2029.','v-acoes'],
- indicadores:['AÇÕES GOVERNAMENTAIS<br>Indicadores de Programa','Indicadores de resultado dos programas, com polaridade, fórmula e acompanhamento de metas e medições de 2026 a 2029.','v-ind'],
- mapa:['AÇÕES GOVERNAMENTAIS<br>Produtos georreferenciados','Localização dos produtos e subprodutos em Fortaleza, com filtros por tipo de georreferenciamento, órgão, MAPP, tipo de obra, bairro, regional e território.','v-geo']};
+ plano:['AÇÕES GOVERNAMENTAIS<br>Ações não orçamentárias e Indicadores','Compromissos 2026 a 2028','v-plano'],
+ acoes:['AÇÕES GOVERNAMENTAIS<br>Ações orçamentárias','Compromissos 2026 a 2029','v-acoes'],
+ indicadores:['AÇÕES GOVERNAMENTAIS<br>Indicadores de Programa','Indicadores dos resultados de 2026 a 2029.','v-ind'],
+ mapa:['AÇÕES GOVERNAMENTAIS<br>Produtos georreferenciados','Localização das entregas','v-geo']};
 function route(){const h=location.hash.slice(1),k=SCR[h]?h:'home',s=SCR[k];
  document.querySelectorAll('.v').forEach(e=>e.hidden=true);$(s[2]).hidden=false;
  $('hTitle').innerHTML=s[0];$('hSub').textContent=s[1];$('hBack').hidden=k==='home';
